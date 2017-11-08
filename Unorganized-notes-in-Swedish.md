@@ -1,5 +1,3 @@
-# Unorganized notes in Swedish
-
 H: Jag har också en fråga när det gäller NDepend som du kanske kan svara på? Jag gillar inte att den räknar feature.cs-filer (som alltså har genererats av VS) som JustMyCode. Har du också sett detta? Har du hittat en lösning?
 
 H: Och kanske en fråga till... Om man ignorerar en rule (dvs bockar bort den): Kan man se att den har ignorerats? Kan man få tillbaka den? Är det bara de specifika issues som fanns just när regeln ignorerades som har tagits bort, dvs kommer regeln tillbaka med nya issues på samma regel?
