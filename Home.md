@@ -54,6 +54,6 @@ H: Klarar den portallösningen du nu har Specflow utan Code behind? http://gaspa
 
 R: Har inte testat. Men borde va lugnt. Enda som krävs är att testet körs och får ett resultat.
 
-R: Hej! Jag har två ideer till: Behålla information om iteration (t.ex. iteration 13) så att man kan gå tillbaka till den iterationen och kolla i ett senare skede. Och att man även på detaljsidan kan klicka på grafiken för scenarios för att få ut dokumentationen. Låter detta görbart? Och smart?
+H: Hej! Jag har två ideer till: Behålla information om iteration (t.ex. iteration 13) så att man kan gå tillbaka till den iterationen och kolla i ett senare skede. Och att man även på detaljsidan kan klicka på grafiken för scenarios för att få ut dokumentationen. Låter detta görbart? Och smart?
 
-R: Sedan har jag nu fått accept på att vi också vill köra portalen. Det är goda nyheter tycker jag :) Det innebär att jag om ett tag får ta in dig som konsult här hos oss under en begränsad period samt att jag och någon/några andra från kan bidra till open scource-projektet. Det finns möjligheter att prata om portalen och arbetssättet på utvecklarkonferenser med. Där kan du och jag samt ** göra gemensam sak med. Om intresse finns.
+H: Sedan har jag nu fått accept på att vi också vill köra portalen. Det är goda nyheter tycker jag :) Det innebär att jag om ett tag får ta in dig som konsult här hos oss under en begränsad period samt att jag och någon/några andra från kan bidra till open scource-projektet. Det finns möjligheter att prata om portalen och arbetssättet på utvecklarkonferenser med. Där kan du och jag samt ** göra gemensam sak med. Om intresse finns.
